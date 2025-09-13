@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  height: 100vh; /* alto completo de la ventana */
+  display: flex;
+  justify-content: center; /* centra horizontal */
+  align-items: center;     /* centra vertical */
+  background: #eef2f7;     /* opcional, fondo suave */
+}
+
+
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 280px;                /* un poquito más ancho para respirar */
+  border: 1px solid #444;      /* color gris oscuro en lugar de negro fuerte */
+  box-shadow: 2px 2px 6px rgba(0,0,0,.2); /* sombra más suave */
+  padding: 1rem;
+  border-radius: 8px;
+  background-color: #f9f9f9;   /* fondo claro para contraste */
+}
+
+#inputs {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+
+#inputs input {
+  padding: .5rem;
+  border: 1px solid #aaa;       /* borde más claro */
+  border-radius: 5px;           /* esquinas redondeadas */
+  outline: none;
+}
+
+#inputs input:focus {
+  border-color: #4a90e2;        /* azul al hacer focus */
+  box-shadow: 0 0 3px #4a90e2;
+}
+
+#btn {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+#btn button {
+  padding: .5rem 1rem;
+  border: 1px solid #4a90e2;    /* borde azul */
+  border-radius: 6px;
+  background: #4a90e2;
+  color: white;
+  cursor: pointer;
+  transition: background .3s ease, transform .1s ease;
+}
+
+#btn button:hover {
+  background: #357ab7;          
+}
+
+#btn button:active {
+  transform: scale(.97);       
+}
